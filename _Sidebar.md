@@ -1,2 +1,2 @@
 [Startseite](/Tagwerk-Berlin/nbhDoku/wiki)
-[Installtion](/Installation)
+[Installtion](/Tagwerk-Berlin/nbhDoku/wiki/Installation)
