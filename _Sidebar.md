@@ -1,1 +1,1 @@
-[Startseite](/https://github.com/Tagwerk-Berlin/nbhDoku/wiki)
+[Startseite](/Tagwerk-Berlin/nbhDoku/wiki)
